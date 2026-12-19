@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | NOORVA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="top-bar">
+        A LITTLE SPARKLE MAKES EVERY MOMENT SPECIAL
+    </div>
+
+    <header class="main-header">
+        <div class="logo">NOORVA</div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="shop.html">SHOP</a>
+            <a href="index.html#collections">COLLECTIONS</a>
+            <a href="cart.html">MY CART</a>
+        </nav>
+    </header>
+
+    <section class="account-section">
+
+        <div class="account-box">
+
+            <h1>Welcome to NOORVA</h1>
+            <p>Create an account or login to continue.</p>
+
+            <div class="account-tabs">
+                <button onclick="showRegister()">CREATE ACCOUNT</button>
+                <button onclick="showLogin()">LOGIN</button>
+            </div>
+
+            <form id="register-form">
+
+                <h2>Create Account</h2>
+
+                <input type="text" id="reg-name"
+                placeholder="Full Name" required>
+
+                <input type="email" id="reg-email"
+                placeholder="Email Address" required>
+
+                <input type="password" id="reg-password"
+                placeholder="Create Password" required>
+
+                <input type="password" id="reg-confirm"
+                placeholder="Confirm Password" required>
+
+                <button type="submit">CREATE ACCOUNT</button>
+
+            </form>
+
+            <form id="login-form" style="display:none;">
+
+                <h2>Login</h2>
+
+                <input type="email" id="login-email"
+                placeholder="Email Address" required>
+
+                <input type="password" id="login-password"
+                placeholder="Password" required>
+
+                <button type="submit">LOGIN</button>
+
+            </form>
+
+            <p id="account-message"></p>
+
+        </div>
+
+    </section>
+
+    <footer class="main-footer">
+        <p>© 2026 NOORVA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/account.js"></script>
+    <script src="js/user.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | NOORVA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="top-bar">
+        A LITTLE SPARKLE MAKES EVERY MOMENT SPECIAL
+    </div>
+
+    <header class="main-header">
+        <div class="logo">NOORVA</div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="shop.html">SHOP</a>
+            <a href="account.html">MY ACCOUNT</a>
+            <a href="cart.html">MY CART</a>
+        </nav>
+    </header>
+
+    <section class="checkout-section">
+
+        <h1>Complete Your Order</h1>
+        <p>Please enter your delivery details.</p>
+
+        <div class="checkout-container">
+
+            <div class="delivery-form">
+
+                <h2>Delivery Information</h2>
+
+                <form id="checkout-form">
+
+                    <input type="text" id="customer-name"
+                    placeholder="Full Name" required>
+
+                    <input type="email" id="customer-email"
+                    placeholder="Email Address" required>
+
+                    <input type="tel" id="customer-phone"
+                    placeholder="Mobile Number" pattern="[0-9]{10}" required>
+
+                    <textarea id="customer-address"
+                    placeholder="Full Delivery Address" required></textarea>
+
+                    <input type="text" id="customer-city"
+                    placeholder="City" required>
+
+                    <input type="text" id="customer-pincode"
+                    placeholder="PIN Code" pattern="[0-9]{6}" required>
+
+                    <h3>Payment Method</h3>
+
+                    <p>Cash on Delivery (Demo)</p>
+
+                    <button type="submit">PLACE ORDER</button>
+
+                </form>
+
+            </div>
+
+            <div class="order-summary">
+
+                <h2>Your Order</h2>
+
+                <div id="checkout-items"></div>
+
+                <h3 id="checkout-total">Total: ₹0</h3>
+
+            </div>
+
+                </div>
+
+        <div id="order-message"></div>
+
+    </section>
+
+    <footer class="main-footer">
+        <p>© 2026 NOORVA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/checkout.js"></script>
+    <script src="js/user.js"></script>
+
+</body>
+</html>
