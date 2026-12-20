@@ -59,9 +59,9 @@ const products = [
 
     {
         id: 8,
-        name: "Shell Necklace Set",
+        name: "Pearl Shell Necklace ",
         category: "Shell",
-        price: 699,
+        price: 299,
         image: "image/shell/shell (2).jpg"
     },
 
