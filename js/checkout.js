@@ -5,8 +5,12 @@ let checkoutItems = document.getElementById("checkout-items");
 let total = 0;
 
 if (cart.length === 0) {
+
     checkoutItems.innerHTML = "<p>Your cart is empty.</p>";
-    document.getElementById("checkout-form").querySelector("button").disabled = true;
+
+    document.getElementById("checkout-form")
+        .querySelector("button").disabled = true;
+
 } else {
 
     cart.forEach(function(item) {
@@ -14,8 +18,17 @@ if (cart.length === 0) {
         total += item.price * item.quantity;
 
         checkoutItems.innerHTML += `
-            <p>${item.name} × ${item.quantity}
-            - ₹${item.price * item.quantity}</p>
+            <div class="checkout-product">
+
+                <img src="${item.image}" alt="${item.name}">
+
+                <div class="checkout-product-info">
+                    <h4>${item.name}</h4>
+                    <p>Quantity: ${item.quantity}</p>
+                    <p>₹${item.price * item.quantity}</p>
+                </div>
+
+            </div>
         `;
 
     });
@@ -24,7 +37,6 @@ if (cart.length === 0) {
 
 document.getElementById("checkout-total").innerHTML =
     "Total: ₹" + total;
-
 
 
 // PLACE ORDER
