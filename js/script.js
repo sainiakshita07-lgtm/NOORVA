@@ -245,6 +245,13 @@ function removeItem(id) {
     });
 
     localStorage.setItem("cart", JSON.stringify(cart));
+    // REFRESH CART WHEN RETURNING TO CART PAGE
+
+window.addEventListener("pageshow", function() {
+    if (document.getElementById("cart-items")) {
+        showCart();
+    }
+});
 
     showCart();
 
