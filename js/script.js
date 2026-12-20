@@ -142,16 +142,31 @@ function showCart() {
 
     if (cart.length === 0) {
 
-        cartItems.innerHTML = `
-            <div class="empty-cart">
-                <h2>Your Cart is Empty</h2>
-                <p>Discover something beautiful for yourself.</p>
-                <a href="shop.html">CONTINUE SHOPPING</a>
-            </div>
-        `;
+    cartItems.innerHTML = `
+        <div class="empty-cart">
 
-    }
+            <div class="empty-cart-icon">♡</div>
 
+            <h2>YOUR CART IS WAITING</h2>
+
+            <p>
+                Your shopping bag is feeling a little lonely.
+                Discover something beautiful and add a little sparkle to your day.
+            </p>
+
+            <a href="shop.html" class="empty-cart-btn">
+                EXPLORE COLLECTIONS →
+            </a>
+
+            <span class="empty-cart-note">
+                BEAUTIFUL THINGS ARE JUST A CLICK AWAY
+            </span>
+
+        </div>
+    `;
+
+    return;
+}
     cart.forEach(function(item) {
 
         total += item.price * item.quantity;
