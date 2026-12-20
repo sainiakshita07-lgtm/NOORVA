@@ -2322,6 +2322,62 @@ img[src*="res11.jpg"] {
     color: #a77c3b;
 }
 
+/* BEAUTIFUL EMPTY CART */
+
+.empty-cart {
+    text-align: center;
+    padding: 75px 20px;
+    max-width: 650px;
+    margin: 30px auto;
+    background: #faf7f2;
+    border: 1px solid #e8ded0;
+}
+
+.empty-cart-icon {
+    font-size: 65px;
+    color: #a77c3b;
+    margin-bottom: 15px;
+    font-family: Georgia, serif;
+}
+
+.empty-cart h2 {
+    color: #4b3023;
+    font-size: 24px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.empty-cart p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 430px;
+    margin: 0 auto 28px;
+}
+
+.empty-cart-btn {
+    display: inline-block;
+    background: #a77c3b;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.empty-cart-btn:hover {
+    background: #4b3023;
+}
+
+.empty-cart-note {
+    display: block;
+    margin-top: 25px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a77c3b;
+}
+
 .related-card:hover span {
     color: #4b3023;
 }
